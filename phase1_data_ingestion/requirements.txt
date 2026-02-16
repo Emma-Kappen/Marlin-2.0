@@ -1,0 +1,32 @@
+# Phase 1: Data Ingestion Requirements
+
+# PDF Processing
+pdfplumber==0.10.3
+pytesseract==0.3.10
+
+# Web Scraping
+beautifulsoup4==4.12.2
+requests==2.31.0
+lxml==4.9.3
+
+# API & Data Processing
+xarray==2023.12.0
+netCDF4==1.6.5
+pandas==2.1.4
+numpy==1.26.3
+
+# Kafka Streaming
+kafka-python==2.0.2
+
+# Logging & Configuration
+python-dotenv==1.0.0
+
+# Development & Testing
+pytest==7.4.3
+pytest-cov==4.1.0
+black==23.12.1
+flake8==6.1.0
+mypy==1.7.1
+
+# Optional: For enhanced functionality
+lxml-stubs==0.5.1

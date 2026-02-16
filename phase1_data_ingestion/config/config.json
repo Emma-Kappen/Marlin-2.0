@@ -1,0 +1,46 @@
+{
+  "kafka": {
+    "bootstrap_servers": ["localhost:9092"],
+    "group_id": "marlin-ingestion",
+    "topics": {
+      "raw_pdfs": "raw-marine-pdfs",
+      "raw_web": "raw-marine-web",
+      "raw_api": "raw-marine-api",
+      "raw_oceanographic": "raw-oceanographic-data"
+    }
+  },
+  "pdf": {
+    "ocr_enabled": false,
+    "timeout": 30
+  },
+  "web": {
+    "scraper_timeout": 10,
+    "scraper_rate_limit": 1.0,
+    "max_depth": 2,
+    "max_pages": 50
+  },
+  "api": {
+    "timeout": 30,
+    "cache_dir": "./data/cache",
+    "endpoints": [
+      {
+        "name": "oceanographic_api",
+        "url": "https://example.com/ocean/data",
+        "type": "json",
+        "auth_required": false
+      },
+      {
+        "name": "fisheries_api",
+        "url": "https://example.com/fisheries/data",
+        "type": "json",
+        "auth_required": false
+      }
+    ]
+  },
+  "data": {
+    "input_directory": "./data/raw",
+    "output_directory": "./data/processed",
+    "archive_directory": "./data/archive",
+    "batch_size": 100
+  }
+}
